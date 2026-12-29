@@ -9,6 +9,7 @@
   <a href="https://www.gowind.cloud/en/"><img src="https://img.shields.io/badge/GoWind-Official%20Docs-00ADD8?style=flat-square&logo=go&logoColor=white" alt="GoWind Docs"></a>
   <a href="https://tx7do.github.io"><img src="https://img.shields.io/badge/Blog-tx7do.github.io-2563EB?style=flat-square&logo=ghost&logoColor=white" alt="Blog"></a>
   <a href="https://medium.com/@yanglinbo"><img src="https://img.shields.io/badge/Medium-Articles-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium"></a>
+  <a href="https://dev.to/tx7do"><img src="https://img.shields.io/badge/DEV.to-tx7do-0A0A0A?style=flat-square&logo=devdotto&logoColor=white" alt="DEV.to"></a>
   <a href="https://juejin.cn/user/1350630784901262"><img src="https://img.shields.io/badge/Juejin-掘金-1E80FF?style=flat-square&logo=juejin&logoColor=white" alt="Juejin"></a>
   <a href="https://www.zhihu.com/people/tx7do"><img src="https://img.shields.io/badge/Zhihu-知乎-0084FF?style=flat-square&logo=zhihu&logoColor=white" alt="Zhihu"></a>
   <a href="https://www.infoq.cn/u/yanglinbo"><img src="https://img.shields.io/badge/InfoQ-Profile-0055FF?style=flat-square&logo=infoq&logoColor=white" alt="InfoQ"></a>
